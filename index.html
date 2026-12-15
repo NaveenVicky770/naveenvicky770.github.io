@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Naveen Kumar Veerapalli · Full Stack Lead</title>
-<meta name="description" content="Full Stack Lead at CDPG, IISc Bangalore. I lead full-stack work on public data platforms with Angular, React, TypeScript and Node.js.">
+<meta name="description" content="Full Stack Lead at CDPG, IISc Bangalore. Backend services in Node.js, Go and Python on Kubernetes, with Angular and React on top.">
 <meta name="theme-color" content="#07080d">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Naveen Kumar Veerapalli · Full Stack Lead">
-<meta property="og:description" content="Full-stack data platforms with Angular, React, TypeScript and Node.js. Full Stack Lead at CDPG, IISc Bangalore.">
+<meta property="og:description" content="Backend, DevOps and frontend for public data platforms: Node.js, Go, Python, Kubernetes. Full Stack Lead at CDPG, IISc Bangalore.">
 <meta property="og:url" content="https://naveenvicky770.github.io/">
 <meta property="og:image" content="https://naveenvicky770.github.io/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -100,7 +100,7 @@ h2{font:700 clamp(1.9rem,5.5vw,3rem)/1.05 var(--head);letter-spacing:-.035em;mar
 
 /* Impact bento */
 .bento{display:grid;gap:1rem;margin-top:2.5rem;grid-template-columns:1fr}
-@media (min-width:720px){.bento{grid-template-columns:repeat(6,1fr)}.c-a{grid-column:span 4}.c-b{grid-column:span 2}.c-c,.c-d,.c-e{grid-column:span 2}}
+@media (min-width:720px){.bento{grid-template-columns:repeat(6,1fr)}.c-a{grid-column:span 4}.c-b{grid-column:span 2}.c-c,.c-d,.c-e{grid-column:span 2}.c-f,.c-g{grid-column:span 3}}
 .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(139,92,246,.12);border:1px solid rgba(139,92,246,.25);margin-bottom:1rem}
 .ico svg{width:22px;height:22px;stroke:#c4b5fd}
 .card h3{font:600 1.2rem/1.25 var(--head);letter-spacing:-.02em;margin-bottom:.45rem}
@@ -207,8 +207,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem
     <div class="wrap">
       <span class="status reveal"><span class="dot"></span>Full Stack Lead · CDPG, IISc Bangalore</span>
       <h1 class="reveal" style="--d:80ms">Naveen Kumar<br><span class="g">Veerapalli</span></h1>
-      <p class="lead reveal" style="--d:160ms">I lead full-stack work on public data platforms at IISc, from the UI to the APIs, and keep them easy to change and safe to ship. Mostly in
-        <span class="rot" aria-label="Angular, React, TypeScript and Node.js"><span class="on">Angular</span><span>React</span><span>TypeScript</span><span>Node.js</span></span>.</p>
+      <p class="lead reveal" style="--d:160ms">I lead full-stack work on public data platforms at IISc: APIs and workers on Kubernetes, with the web apps on top. These days mostly in
+        <span class="rot" aria-label="Node.js, Go, Python, Kubernetes and Angular"><span class="on">Node.js</span><span>Go</span><span>Python</span><span>Kubernetes</span><span>Angular</span></span>.</p>
       <div class="ctas reveal" style="--d:240ms">
         <a class="btn primary" href="https://www.linkedin.com/in/naveenvicky/" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
@@ -219,8 +219,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem
       </div>
       <div class="stats">
         <div class="stat reveal" style="--d:300ms"><b><span data-count="4">4</span>+ yrs</b><span>shipping production platforms</span></div>
-        <div class="stat reveal" style="--d:360ms"><b>13 → 16</b><span>Angular upgrade across 3 platforms</span></div>
-        <div class="stat reveal" style="--d:420ms"><b><span data-count="80">80</span>%+</b><span>test coverage on GMAS</span></div>
+        <div class="stat reveal" style="--d:360ms"><b>Node · Go · Py</b><span>backend services in production</span></div>
+        <div class="stat reveal" style="--d:420ms"><b>K8s</b><span>Docker, Jenkins and GitHub Actions</span></div>
       </div>
     </div>
   </section>
@@ -229,33 +229,43 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem
     <div class="wrap">
       <p class="kicker reveal">Selected impact</p>
       <h2 class="reveal">Things I've shipped at CDPG and IUDX</h2>
-      <p class="sub reveal">Data exchanges and marketplaces built at IISc Bangalore, used to share urban and public datasets safely.</p>
+      <p class="sub reveal">Backend services, infrastructure and apps for data exchanges built at IISc Bangalore, used to share and analyse public datasets safely.</p>
       <div class="bento">
         <article class="card c-a reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18l-1.5 11h-15z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg></div>
-          <h3>Data Marketplace</h3>
-          <p>Built and launched the Data Marketplace application end to end, covering six core use cases with a strong focus on a clear, simple experience for data providers and consumers.</p>
-          <div class="tags"><span class="tag">Angular</span><span class="tag">TypeScript</span><span class="tag">UX</span><span class="tag">6 use cases</span></div>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"/></svg></div>
+          <h3>Secure data sandbox on Kubernetes</h3>
+          <p>A Go API and workers that launch notebook environments for researchers on Kubernetes and Kubeflow: job scheduling, PVC mounts, init containers that seed notebooks, and CronJobs that manage slots and credits.</p>
+          <div class="tags"><span class="tag">Go</span><span class="tag">client-go</span><span class="tag">Kubeflow</span><span class="tag">PostgreSQL</span><span class="tag">RabbitMQ</span></div>
         </article>
         <article class="card c-b reveal" style="--d:80ms">
           <h3>Test coverage</h3>
           <div class="ring" data-ring="80"><b>80%+</b></div>
-          <p>Raised GMAS coverage past 80% and added end-to-end flows and upgrade testing guides.</p>
+          <p>Raised GMAS coverage past 80% with end-to-end flows and upgrade testing guides.</p>
         </article>
         <article class="card c-c reveal">
-          <h3>Framework upgrades</h3>
-          <div class="upg"><em>v13</em><span class="arrow"></span>v16</div>
-          <p>Moved three platforms from Angular 13 to 16 without stopping feature work.</p>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 18v-6M9 15l3 3 3-3"/></svg></div>
+          <h3>Files &amp; data-quality API</h3>
+          <p>TypeScript service for large uploads to S3, MinIO and GCS with presigned URLs and multipart, plus workers that score data quality and build reports.</p>
         </article>
         <article class="card c-d reveal" style="--d:80ms">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
-          <h3>Consent &amp; delegation</h3>
-          <p>Delegation flows, consent updates and API-usage modules across IUDX, ADeX, GMAS and partner data exchanges in India and Ghana, plus the Sata ID identity tool.</p>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18l-1.5 11h-15z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg></div>
+          <h3>Data Marketplace</h3>
+          <p>Built and launched with six core use cases, plus consent and delegation flows across partner exchanges in India and Ghana.</p>
         </article>
         <article class="card c-e reveal" style="--d:160ms">
+          <h3>Framework upgrades</h3>
+          <div class="upg"><em>v13</em><span class="arrow"></span>v16</div>
+          <p>Moved three Angular platforms from 13 to 16 without stopping feature work.</p>
+        </article>
+        <article class="card c-f reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="M9 12h6M12 9v6"/></svg></div>
+          <h3>Highly available queues</h3>
+          <p>Redis Sentinel and Cluster support across the API, its workers and the Python data transformer, so a node failure doesn't stop processing.</p>
+        </article>
+        <article class="card c-g reveal" style="--d:80ms">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.8-3.3 3.2-5 6-5s5.2 1.7 6 5"/><path d="M16 4.5a3 3 0 0 1 0 6M18.5 15c1.4.7 2.2 2.4 2.5 5"/></svg></div>
-          <h3>Mentoring &amp; standards</h3>
-          <p>Wrote the team's Angular best-practice docs, mentor juniors, interview candidates, and run Gen AI tooling demos (GitHub Copilot and more) to speed up our workflow.</p>
+          <h3>Mentoring &amp; Gen AI</h3>
+          <p>Best-practice docs, mentoring and interviews, and Gen AI tooling demos (GitHub Copilot and more) to speed up the team.</p>
         </article>
       </div>
     </div>
@@ -270,7 +280,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem
       </div>
       <div class="tl" id="tl"><span class="fill" id="tlfill"></span>
         <div class="job now reveal"><p class="when">Now</p><h3>Full Stack Lead</h3><p class="org">Centre of Data for Public Good (CDPG), IISc Bangalore</p>
-          <ul><li>Lead full-stack delivery on data exchange and marketplace platforms</li><li>Own architecture, code standards and test strategy across the stack</li><li>Mentoring, reviews and technical interviews</li></ul></div>
+          <ul><li>Backend services in Node.js, Go and Python: storage, data-quality and sandbox APIs</li><li>Kubernetes deployments, Redis Sentinel and Cluster, CI with Jenkins and GitHub Actions</li><li>Lead the Angular and React apps; mentoring, reviews and interviews</li></ul></div>
         <div class="job reveal"><p class="when">From Jul 2025</p><h3>Senior Software Engineer</h3><p class="org">Centre of Data for Public Good (CDPG), IISc Bangalore</p>
           <ul><li>Promoted for delivering high-impact products across platforms</li><li>Built and launched the Data Marketplace; Angular 13 to 16 on three platforms</li><li>Raised GMAS test coverage past 80%; Gen AI tooling POCs for the team</li></ul></div>
         <div class="job reveal"><p class="when">Mar 2022 – Jul 2025</p><h3>Software Engineer</h3><p class="org">India Urban Data Exchange (IUDX), IISc Bangalore</p>
@@ -288,24 +298,27 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem
   <section id="skills">
     <div class="wrap">
       <p class="kicker reveal">Toolkit</p>
-      <h2 class="reveal">What I work with</h2>
+      <h2 class="reveal">What I work with now</h2>
     </div>
     <div class="marquee reveal" aria-hidden="true"><div class="track" id="track">
-      <span class="chip hl">Angular</span><span class="chip hl">Full stack</span><span class="chip">TypeScript</span><span class="chip hl">React</span><span class="chip">RxJS</span><span class="chip">Redux</span><span class="chip hl">Node.js</span><span class="chip">Express</span><span class="chip">MongoDB</span><span class="chip">SQL</span><span class="chip">Jest</span><span class="chip">Karma</span><span class="chip">Jasmine</span><span class="chip">E2E testing</span><span class="chip">Git</span><span class="chip">HTML5</span><span class="chip">CSS</span>
+      <span class="chip hl">Node.js</span><span class="chip hl">Go</span><span class="chip hl">Python</span><span class="chip">TypeScript</span><span class="chip hl">Kubernetes</span><span class="chip">Docker</span><span class="chip">Redis</span><span class="chip">PostgreSQL</span><span class="chip">RabbitMQ</span><span class="chip">S3 · MinIO</span><span class="chip">Elasticsearch</span><span class="chip">Jenkins</span><span class="chip">GitHub Actions</span><span class="chip hl">Angular</span><span class="chip">React</span><span class="chip">Jest</span>
     </div></div>
     <div class="wrap groups">
-      <article class="card reveal"><h3>Frontend</h3><p>Angular, React, Redux, TypeScript, JavaScript, HTML5, CSS, responsive and mobile-first UI.</p></article>
-      <article class="card reveal" style="--d:80ms"><h3>Backend &amp; data</h3><p>Node.js, Express, MongoDB, SQL. Comfortable on the API side of a feature.</p></article>
-      <article class="card reveal" style="--d:160ms"><h3>Quality &amp; teamwork</h3><p>Jest, Karma, Jasmine, end-to-end tests, Git. Agile teams with QA and product.</p></article>
+      <article class="card reveal"><h3>Backend &amp; data</h3><p>Node.js and Express with TypeScript, Go, Python. PostgreSQL, MongoDB, Redis, RabbitMQ, Elasticsearch, DuckDB and Parquet. OpenAPI-first APIs.</p></article>
+      <article class="card reveal" style="--d:80ms"><h3>DevOps &amp; cloud</h3><p>Docker, Kubernetes (deployments, ingress, CronJobs, volumes), Kubeflow, S3, MinIO and GCS, Jenkins, GitHub Actions, Elastic APM.</p></article>
+      <article class="card reveal" style="--d:160ms"><h3>Frontend &amp; quality</h3><p>Angular, React, Next.js, TypeScript. Jest, Karma, Jasmine and end-to-end tests.</p></article>
     </div>
   </section>
 
   <section id="projects">
     <div class="wrap">
       <p class="kicker reveal">Open source</p>
-      <h2 class="reveal">Earlier projects on GitHub</h2>
-      <p class="sub reveal">My current work lives in employer repositories. These are public projects from my college and internship years. I've also built a movie booking app in React and the frontend of a hospital admin app for a pet NGO in Angular.</p>
+      <h2 class="reveal">Work in the open, and where I started</h2>
+      <p class="sub reveal">Public repositories I contribute to at CDPG, then projects from my college and internship years. I've also built a movie booking app in React and the frontend of a hospital admin app for a pet NGO in Angular.</p>
       <div class="projects">
+        <a class="card proj reveal" href="https://github.com/datakaveri/sandbox-connect-api" target="_blank" rel="noopener"><div class="top"><span>At CDPG · 2026</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></div><h3>sandbox-connect-api</h3><p>Go API and workers that run secure notebook sandboxes on Kubernetes.</p><span class="lang"><i style="background:#00add8"></i>Go</span></a>
+        <a class="card proj reveal" style="--d:80ms" href="https://github.com/datakaveri/files-connect-api" target="_blank" rel="noopener"><div class="top"><span>At CDPG · 2025–26</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></div><h3>files-connect-api</h3><p>Uploads, presigned downloads and data-quality reports over S3, MinIO and GCS.</p><span class="lang"><i style="background:#3178c6"></i>TypeScript</span></a>
+        <a class="card proj reveal" style="--d:160ms" href="https://github.com/datakaveri/iudx-data-transformer" target="_blank" rel="noopener"><div class="top"><span>At CDPG · 2026</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></div><h3>iudx-data-transformer</h3><p>Python workers that turn exchange data into Parquet, with Redis Sentinel queues.</p><span class="lang"><i style="background:#3572a5"></i>Python</span></a>
         <a class="card proj reveal" href="https://github.com/NaveenVicky770/RGUKT-Ongole-main-site" target="_blank" rel="noopener"><div class="top"><span>Website · 2021</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></div><h3>RGUKT Ongole website</h3><p>The official college website, built with two other interns.</p><span class="lang"><i style="background:#4f5d95"></i>PHP</span></a>
         <a class="card proj reveal" style="--d:80ms" href="https://github.com/NaveenVicky770/Online-Outpass-Portal" target="_blank" rel="noopener"><div class="top"><span>Portal · 2021</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></div><h3>Online Outpass Portal</h3><p>Students request and get outpasses online, with no paperwork.</p><span class="lang"><i style="background:#4f5d95"></i>PHP</span></a>
         <a class="card proj reveal" style="--d:160ms" href="https://github.com/NaveenVicky770/COMPETITIVE_EXAMS_PORTAL" target="_blank" rel="noopener"><div class="top"><span>Platform · 2021</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></div><h3>Competitive Exams Portal</h3><p>Practice tests for students preparing for competitive exams.</p><span class="lang"><i style="background:#4f5d95"></i>PHP</span></a>
